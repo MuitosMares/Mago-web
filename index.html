@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalha de Magos Esbugalhados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Batalha de Magos Esbugalhados</h1>
+
+        <div class="battlefield">
+            <div class="character player">
+                <div class="eyes">
+                    <div class="eye"></div><div class="eye"></div>
+                </div>
+                <h2>Mago do Trovão (Você)</h2>
+                <div class="health-bar">
+                    <span id="player-health-display">100</span>
+                    <progress id="player-hp" value="100" max="100"></progress>
+                </div>
+                <div class="stats">
+                    <span>Poções: <span id="potion-count">2</span></span>
+                </div>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="character enemy">
+                <div class="eyes">
+                    <div class="eye"></div><div class="eye"></div>
+                </div>
+                <h2>Feiticeiro das Sombras</h2>
+                <div class="health-bar">
+                    <span id="enemy-health-display">100</span>
+                    <progress id="enemy-hp" value="100" max="100"></progress>
+                </div>
+            </div>
+        </div>
+
+        <div class="log-area">
+            <p id="message-log">A batalha começou! Escolha seu primeiro feitiço.</p>
+        </div>
+
+        <div class="actions">
+            <button id="spell-1" onclick="playerAction(1)">Bola de Fogo (Dano: 30, Acerto: 60%)</button>
+            <button id="spell-2" onclick="playerAction(2)">Raio Congelante (Dano: 20, Acerto: 80%)</button>
+            <button id="spell-3" onclick="playerAction(3)">Chuva de Meteoros (Dano: 50, Acerto: 30%)</button>
+            <button id="spell-4" onclick="playerAction(4)">Escudo Místico (Defesa, Acerto: 100%)</button>
+            <button id="spell-5" onclick="playerAction(5)">Poção de Cura (+35 HP, Restam 2)</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
